@@ -1,0 +1,30 @@
+# Keil / MDK-ARM 忽略文件
+*.o
+*.d
+*.crf
+*.htm
+*.dep
+*.map
+*.lst
+*.axf
+*.lnp
+*.sct
+*.hex
+*.bin
+*.build_log.htm
+DebugConfig/
+Objects/
+Listings/
+
+# STM32CubeIDE 忽略文件
+Debug/
+Release/
+.mxproject
+
+# OS 生成的垃圾文件
+.DS_Store
+Thumbs.db
+
+# 忽略 Keil 的个人用户配置文件
+*.uvguix.*
+*.uvoptx
